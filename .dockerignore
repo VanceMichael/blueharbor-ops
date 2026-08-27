@@ -1,0 +1,9 @@
+.git
+.github
+.gomark-authoring
+bin
+data
+*.db
+*.db-shm
+*.db-wal
+*.log
